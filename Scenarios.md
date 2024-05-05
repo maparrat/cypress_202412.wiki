@@ -1,4 +1,4 @@
-I can certainly help you create a markdown file (.md) documenting the Cypress test cases you provided. Here's the content for the file:
+
 
 ```markdown
 ## Cypress Test Cases Documentation
